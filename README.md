@@ -4,13 +4,13 @@ Independent researcher working on number theory, Farey fractions and computation
 
 ## Research with reproducible checks
 
-### [The first four consecutive denominators are also the first five](https://github.com/SaarShai/totient-runs/releases/tag/v1.0.0)
+### [The first four consecutive integers n with 2φ(n) ≤ n](https://github.com/SaarShai/totient-runs/releases/tag/v1.1.0)
 
 For which denominators are at most half the fractions already in lowest terms? Every even denominator qualifies.
 Finding four consecutive successes requires two qualifying odd neighbors of the same even integer.
 The first run begins at **1,255,062,759,604,928,928,164,664**.
-[Read the argument](https://github.com/SaarShai/totient-runs/tree/v1.0.0) or [inspect the Lean theorems](https://github.com/SaarShai/totient-runs/blob/v1.0.0/proof/Minimality.lean).
-The finite computation uses native evaluation. This AI-assisted research note has not undergone external peer review.
+[Read the paper](https://github.com/SaarShai/totient-runs/blob/v1.1.0/paper/first-four.pdf), [inspect the Lean theorems](https://github.com/SaarShai/totient-runs/blob/v1.0.0/proof/Minimality.lean) or [rerun the code](https://github.com/SaarShai/totient-runs/tree/v1.0.0).
+The finite computation uses native evaluation. Two AI systems reviewed the paper; no human expert has reviewed it yet.
 
 ### [Above-average gaps in Farey sequences](https://lefttosolve.com/p/oeis-a262669)
 
