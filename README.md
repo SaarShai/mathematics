@@ -4,6 +4,22 @@ Independent researcher working on number theory, Farey fractions and computation
 
 ## Research with reproducible checks
 
+### [Exceptional primes and factorizations of leading power sums over F_q[t]](https://github.com/SaarShai/exceptional-primes-power-sums)
+
+Böckle and Thakur stated a list of hypotheses about the prime factors of power sums over polynomials with coefficients in a finite field.
+The paper proves Hypothesis 6.3 for every q > 2, with a sharp digit-deletion threshold, and settles the ternary case of Hypothesis 6.1(1) quantitatively.
+It proves Hypothesis 6.1(3) and gives counterexamples to Hypotheses 6.1(2), 6.1(4) and the final clause of 6.4 as printed. Hypothesis 6.1(1) for primes q > 3 remains open.
+[Read the paper](https://github.com/SaarShai/exceptional-primes-power-sums/blob/main/paper/paper.pdf) or [rerun the checks](https://github.com/SaarShai/exceptional-primes-power-sums/blob/main/verify/audit_verify.py), which use only standard Python.
+Submitted to arXiv. Two AI systems reviewed the paper; no human expert has reviewed it yet.
+
+### [Sharp density thresholds for consecutive triples in stable sets](https://github.com/SaarShai/stable-sets-consecutive-triples)
+
+When must a set of integers contain three consecutive numbers n+1, n+2, n+3 for many n?
+For stable sets with equal density in every residue class, density above 1/6 is enough, and an explicit example shows 1/6 is sharp. For weakly stable sets the sharp threshold is 1/4.
+As an application, for a positive lower proportion of n, each of n+1, n+2, n+3 has a prime factor above its 233/250 power.
+[Read the paper](https://github.com/SaarShai/stable-sets-consecutive-triples/blob/main/paper/paperA.pdf) or [inspect the Lean files](https://github.com/SaarShai/stable-sets-consecutive-triples/tree/main/lean).
+Preprint. Two AI systems reviewed the paper; no human expert has reviewed it yet.
+
 ### [The first four consecutive integers n with 2φ(n) ≤ n](https://github.com/SaarShai/totient-runs/releases/tag/v1.1.1)
 
 For which denominators are at most half the fractions already in lowest terms? Every even denominator qualifies.
