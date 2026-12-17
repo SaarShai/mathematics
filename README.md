@@ -26,7 +26,8 @@ For which denominators are at most half the fractions already in lowest terms? E
 Finding four consecutive successes requires two qualifying odd neighbors of the same even integer.
 The first run begins at **1,255,062,759,604,928,928,164,664**.
 [Read the paper](https://github.com/SaarShai/totient-runs/blob/v1.1.1/paper/first-four.pdf), [inspect the Lean theorems](https://github.com/SaarShai/totient-runs/blob/v1.0.0/proof/Minimality.lean) or [rerun the code](https://github.com/SaarShai/totient-runs/tree/v1.0.0).
-The finite computation uses native evaluation. Two AI systems reviewed the paper; no human expert has reviewed it yet.
+The finite computation uses native evaluation.
+Submitted to arXiv. Two AI systems reviewed the paper; no human expert has reviewed it yet.
 
 ### [Above-average gaps in Farey sequences](https://lefttosolve.com/p/oeis-a262669)
 
