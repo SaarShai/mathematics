@@ -1,8 +1,16 @@
 # Mathematics · Saar Shai
 
-Independent researcher working on number theory, Farey fractions and computational verification.
+Independent researcher working on finite geometry, number theory, Farey fractions and computational verification.
 
 ## Research with reproducible checks
+
+### [Completing finite point sets without adding directions](https://github.com/SaarShai/affine-completion)
+
+How far can a finite noncollinear point set grow without creating a new direction?
+If every line in a determined direction that meets the set contains at least three of its points, the largest such extension is its affine span over a finite subfield.
+The paper applies this to two conjectures on directions and to the possible ranks of linear sets.
+[Read the paper](https://github.com/SaarShai/affine-completion/blob/main/paper/completion.pdf) or [rerun the finite checks](https://github.com/SaarShai/affine-completion/tree/main/verify).
+Working preprint. Two AI systems reviewed the argument. It has not undergone human peer review.
 
 ### [Exceptional primes and factorizations of leading power sums over F_q[t]](https://github.com/SaarShai/exceptional-primes-power-sums)
 
