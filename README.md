@@ -2,6 +2,8 @@
 
 Independent researcher working on finite geometry, number theory, Farey fractions and computational verification.
 
+[ORCID](https://orcid.org/0009-0002-2266-7909) · [BibTeX for all five preprints](papers.bib)
+
 ## Research with reproducible checks
 
 ### [Counting linear sets of high minimum weight on a projective line](https://github.com/SaarShai/linear-set-counts)
