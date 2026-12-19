@@ -4,6 +4,13 @@ Independent researcher working on finite geometry, number theory, Farey fraction
 
 ## Research with reproducible checks
 
+### [Counting linear sets of high minimum weight on a projective line](https://github.com/SaarShai/linear-set-counts)
+
+There are **q² + 2q + 3** projective linear classes of spanning rank-four linear sets over the field of order q on the projective line over its quartic extension.
+Using the completion theorem below, the paper counts **23 and 43** projective semilinear classes of binary supports with no weight-one points in the rank-11 degree-12 and rank-15 degree-16 cases, respectively.
+[Read the paper](https://github.com/SaarShai/linear-set-counts/blob/main/companion.pdf) or [explore the catalogues and checks](https://github.com/SaarShai/linear-set-counts#reproduction).
+Working preprint. Two AI systems reviewed the argument. It has not undergone human peer review.
+
 ### [Completing finite point sets without adding directions](https://github.com/SaarShai/affine-completion)
 
 How far can a finite noncollinear point set grow without creating a new direction?
